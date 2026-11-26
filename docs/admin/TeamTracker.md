@@ -14,7 +14,7 @@ Tracks onboarding/offboarding status, system access, and primary responsibilitie
 | **Chip Krotee** | Co-Founder | YYYY-MM-DD | Active | Slack & GDrive | Strategic oversight and finance | — |
 | **Scott Krotee** | Head of Product | 2022-03-01 | Active | Full | Product strategy, engineering, roadmap, and partnerships | — |
 | **Beau Corrales** | Head of Football | 2025-11-01 | Active | Slack, Pipedrive, GDrive | Sales & Football Vertical | — |
-| **Bobby Novak** | Full Stack Engineer | YYYY-MM-DD | Active | Full | Advisory role | — |
+| **Bobby Novak** | Full Stack Engineer | YYYY-MM-DD | Inactive | Full | Advisory role | — |
 | **Yogender** | Full Stack Engineer | YYYY-MM-DD | Active | GitHub, Heroku, AWS | Backend & frontend development | — |
 | **Ajay** | Software Engineer (Contractor) | 2026-03-01 | Active | GitHub, Heroku, AWS | Backend & frontend development | Yogender's Padawan |
 | **Maggie Brooks** | Software Engineer | 2024-12-01 | Active | Slack, GitHub | Full stack development | — |
