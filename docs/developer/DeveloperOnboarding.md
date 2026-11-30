@@ -12,7 +12,7 @@ If anything is unclear, ask in `#development-discussion`.
 
 As a developer at DSA Labs, your role is to:
 
-- Build and improve StatLink and ImpactCap features
+- Build and improve StatLink and Arkenstone AS features
 - Resolve bugs and maintain system reliability
 - Collaborate with Product on scoped tickets
 - Ship clean, tested code to staging and production

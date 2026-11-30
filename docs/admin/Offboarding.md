@@ -1,7 +1,7 @@
 # 🧱 DSA Labs – Offboarding Guide
 
 **Purpose:**  
-This document outlines the standard offboarding process for DSA Labs contributors across products (StatLink, ImpactCap, Walter Camp, etc.).  
+This document outlines the standard offboarding process for DSA Labs contributors across products (StatLink, Arkenstone AS, Walter Camp, etc.).  
 It ensures security, smooth handoff, and proper documentation of all transitions.
 
 ---
@@ -50,7 +50,7 @@ It ensures security, smooth handoff, and proper documentation of all transitions
 - [ ] Forward to relevant team inbox for 30 days, then disable.  
 
 ### Internal Platforms
-- [ ] Remove from StatLink, ImpactCap, etc. admin dashboards.  
+- [ ] Remove from StatLink, Arkenstone AS, etc. admin dashboards.  
 - [ ] Reassign managed teams, API keys, and analytics uploads.  
 
 ### Partner / Client Access
