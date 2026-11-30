@@ -32,7 +32,7 @@ We are excited to have you with us. This documentation is for getting you fully 
 
 ### Product
 - [StatLink Quick Start](docs/product/StatLink%20Quick%20Start%20Guide.pdf)
-- [ImpactCap Quick Start](docs/product/ImpactCap%20Quick%20Start%20Guide.pdf)
+- [Arkenstone AS Quick Start](docs/product/ImpactCap%20Quick%20Start%20Guide.pdf)
 - [StatLink Runthrough](docs/product/StatLinkRunthrough.md)
 
 ---

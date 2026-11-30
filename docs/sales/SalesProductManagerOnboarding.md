@@ -14,7 +14,7 @@ As a Sales & Product Manager, your role sits at the intersection of **customer, 
 - Translate customer needs into clear product requirements
 - Create structured Jira tickets and PRDs
 - Align with engineering on priorities and delivery
-- Use StatLink and ImpactCap to support sales and decision-making
+- Use StatLink and Arkenstone AS to support sales and decision-making
 
 ---
 
@@ -193,7 +193,7 @@ We use:
 
 Use these resources to stay consistent in outreach and demos:
 
-- [StatLink & ImpactCap Sales Package](./StatLinkandImpactCapSalesPackage.pdf)
+- [StatLink & Arkenstone AS Sales Package](./StatLinkandImpactCapSalesPackage.pdf)
 - [Sales & Customer Success Manual](./SalesCustomerSuccessManual.pdf)
 
 Focus on:

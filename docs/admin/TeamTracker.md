@@ -1,7 +1,7 @@
 # 👥 DSA Labs — Team Tracker
 
 **Purpose:**  
-Centralized record of all active, former, and contractor team members across DSA Labs and its products (StatLink, ImpactCap, Walter Camp, etc.).  
+Centralized record of all active, former, and contractor team members across DSA Labs and its products (StatLink, Arkenstone AS, Walter Camp, etc.).  
 Tracks onboarding/offboarding status, system access, and primary responsibilities.
 
 ---
